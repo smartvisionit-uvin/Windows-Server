@@ -22,6 +22,15 @@ The device will now appear on the Action1 Dashboard
 
 <img width="1627" height="251" alt="image" src="https://github.com/user-attachments/assets/968126c9-b0b3-48ff-8675-3b860a813751" />
 
+Select all pending updates and click Deploy updates
+
+<img width="1341" height="723" alt="image" src="https://github.com/user-attachments/assets/13b2f4d8-fdaf-4b27-8a33-57366756f426" />
+
+Select "Run now" and click deploy
+
+<img width="1261" height="841" alt="image" src="https://github.com/user-attachments/assets/7b3a1232-c585-4c1b-84b5-c00ec008ea16" />
+
+
 
 
 
