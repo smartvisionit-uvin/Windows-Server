@@ -14,7 +14,17 @@ Copy URL
 
 <img width="934" height="694" alt="image" src="https://github.com/user-attachments/assets/3a26eda0-0422-40c5-8ecf-34036aa4e0f5" />
 
-Log in to the Domain Controller, open a browser and paste the link in the browser
+Log in to the Domain Controller, open a browser and paste the link in the browser. This downloads the MSI
+
+<img width="397" height="196" alt="image" src="https://github.com/user-attachments/assets/583ff664-9842-4c5c-bf99-910c4140d11e" />
+
+The device will now appear on the Action1 Dashboard
+
+<img width="1627" height="251" alt="image" src="https://github.com/user-attachments/assets/968126c9-b0b3-48ff-8675-3b860a813751" />
+
+
+
+
 
 
 
